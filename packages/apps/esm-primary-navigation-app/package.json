@@ -39,7 +39,7 @@
   },
   "dependencies": {
     "@carbon/react": "^1.92.1",
-    "lodash-es": "^4.17.21"
+    "lodash-es": "^4.17.23"
   },
   "peerDependencies": {
     "@carbon/react": "1.x",

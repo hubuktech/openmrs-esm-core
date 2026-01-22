@@ -55,7 +55,7 @@
     "access": "public"
   },
   "dependencies": {
-    "lodash-es": "^4.17.21",
+    "lodash-es": "^4.17.23",
     "single-spa-react": "^6.0.2"
   },
   "peerDependencies": {
