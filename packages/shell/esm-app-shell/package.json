@@ -54,7 +54,7 @@
     "single-spa": "^6.0.3",
     "swc-loader": "^0.2.6",
     "swr": "2.2.5",
-    "webpack": "^5.99.9",
+    "webpack": "^5.104.1",
     "webpack-pwa-manifest": "^4.3.0",
     "workbox-core": "^6.1.5",
     "workbox-routing": "^6.1.5",
