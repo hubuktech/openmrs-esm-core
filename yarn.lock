@@ -3806,7 +3806,7 @@ __metadata:
     cross-env: "npm:^7.0.3"
     happy-dom: "npm:^17.4.7"
     jsdom: "npm:^26.1.0"
-    lodash: "npm:^4.17.21"
+    lodash: "npm:^4.18.1"
     path-to-regexp: "npm:6.1.0"
     rimraf: "npm:^6.0.1"
     vitest: "npm:^4.0.7"
@@ -4164,7 +4164,7 @@ __metadata:
     copy-webpack-plugin: "npm:^11.0.0"
     css-loader: "npm:^5.2.7"
     fork-ts-checker-webpack-plugin: "npm:^6.5.3"
-    lodash: "npm:^4.17.21"
+    lodash: "npm:^4.18.1"
     lodash-es: "npm:^4.17.21"
     sass-embedded: "npm:^1.89.0"
     sass-loader: "npm:^16.0.5"
@@ -15172,6 +15172,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"lodash@npm:^4.18.1":
+  version: 4.18.1
+  resolution: "lodash@npm:4.18.1"
+  checksum: 10/306fea53dfd39dad1f03d45ba654a2405aebd35797b673077f401edb7df2543623dc44b9effbb98f69b32152295fff725a4cec99c684098947430600c6af0c3f
+  languageName: node
+  linkType: hard
+
 "log-update@npm:^6.1.0":
   version: 6.1.0
   resolution: "log-update@npm:6.1.0"
@@ -16358,7 +16365,7 @@ __metadata:
     html-webpack-plugin: "npm:^5.5.0"
     html-webpack-tags-plugin: "npm:^3.0.2"
     inquirer: "npm:^7.3.3"
-    lodash: "npm:^4.17.21"
+    lodash: "npm:^4.18.1"
     lodash-es: "npm:^4.17.21"
     mini-css-extract-plugin: "npm:^2.9.1"
     node-watch: "npm:^0.7.4"
